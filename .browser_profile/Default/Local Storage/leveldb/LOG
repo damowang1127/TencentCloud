@@ -1,0 +1,5 @@
+2026/12/27-12:46:08.358 6db8 Recovering log #55
+2026/12/27-12:46:08.358 6db8 Level-0 table #57: started
+2026/12/27-12:46:08.360 6db8 Level-0 table #57: 1618 bytes OK
+2026/12/27-12:46:08.367 6db8 Delete type=0 #55
+2026/12/27-12:46:08.367 6db8 Delete type=3 #53

@@ -1,0 +1,555 @@
+{
+  "cookies": [
+    {
+      "name": "path",
+      "value": "/",
+      "domain": "cloud.tencent.com",
+      "path": "/console",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "qcloud_uid",
+      "value": "YIA8lDK6xy5l",
+      "domain": ".cloud.tencent.com",
+      "path": "/",
+      "expires": 1832859138.33479,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "language",
+      "value": "zh",
+      "domain": ".cloud.tencent.com",
+      "path": "/",
+      "expires": 1803483138.334887,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "qcstats_seo_keywords",
+      "value": "%E5%93%81%E7%89%8C%E8%AF%8D-%E5%93%81%E7%89%8C%E8%AF%8D-%E7%99%BB%E5%BD%95",
+      "domain": ".tencent.com",
+      "path": "/",
+      "expires": 1800891138,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "trafficParams",
+      "value": "***%24%3Btimestamp%3D1798299138942%3Bfrom_type%3Dserver%3Btrack%3Da8632311-1e28-440c-9452-bab74bc6534c%3B%24***",
+      "domain": ".cloud.tencent.com",
+      "path": "/",
+      "expires": 1803483139,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "ewpUid",
+      "value": "3d53870d-8ba7-4da2-a0db-fb88a5d78d50",
+      "domain": ".ewp.cloud.tencent.com",
+      "path": "/",
+      "expires": 1829835139.109957,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "ewpUid",
+      "value": "3d53870d-8ba7-4da2-a0db-fb88a5d78d50",
+      "domain": ".cloud.tencent.com",
+      "path": "/",
+      "expires": 1829835139,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_gcl_au",
+      "value": "1.1.1418315140.1798299139",
+      "domain": ".tencent.com",
+      "path": "/",
+      "expires": 1806075139,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "loginType",
+      "value": "wx",
+      "domain": ".cloud.tencent.com",
+      "path": "/",
+      "expires": 1813898780.672952,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "qcloud_from",
+      "value": "qcloud.weixin.seo-1798299160728",
+      "domain": ".tencent.com",
+      "path": "/",
+      "expires": 1800891160,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "qcact_fingerprint",
+      "value": "fp_server_2085b4a88ec4_my4kzm1q",
+      "domain": "cloud.tencent.com",
+      "path": "/",
+      "expires": 1798385728.456946,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "qcmainCSRFToken",
+      "value": "OcrPVJo1P8VB",
+      "domain": ".cloud.tencent.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "qcloud_visitId",
+      "value": "81d28c9ae626d2143efe5d6b7015ee12",
+      "domain": ".tencent.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "qcmainCSRFToken",
+      "value": "SylwrePTbml",
+      "domain": ".qcloud.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "uin",
+      "value": "100017108638",
+      "domain": ".qcloud.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "qcmainCSRFToken",
+      "value": "HyxPBxwTZ7x",
+      "domain": ".cloud.tencent.cn",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "uin",
+      "value": "100017108638",
+      "domain": ".cloud.tencent.cn",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "lastLoginIdentity",
+      "value": "33e54bece2b33c186be47644bdedc7e7",
+      "domain": ".cloud.tencent.com",
+      "path": "/",
+      "expires": 1813898784.823057,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "refreshSession",
+      "value": "1",
+      "domain": ".cloud.tencent.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "qcstats_ouin-100017108638",
+      "value": "100017108638",
+      "domain": ".tencent.com",
+      "path": "/",
+      "expires": 1798386113,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "qcstats_utype-100017108638",
+      "value": "0",
+      "domain": ".tencent.com",
+      "path": "/",
+      "expires": 1798386113,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "TDC_itoken",
+      "value": "664529424%3A1798299775",
+      "domain": "cloud.tencent.com",
+      "path": "/",
+      "expires": 1832859775.504216,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "saas_synced_session",
+      "value": "100017108638%7C-PZEA2Vy6JrAsroqjfAQf0Z8OpLMJ1FKqGh6rdce4hU_",
+      "domain": ".cloud.tencent.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "uin",
+      "value": "100017108638",
+      "domain": ".dnspod.cn",
+      "path": "/",
+      "expires": 1798472577.625011,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "skey",
+      "value": "-PZEA2Vy6JrAsroqjfAQf0Z8OpLMJ1FKqGh6rdce4hU_",
+      "domain": ".dnspod.cn",
+      "path": "/",
+      "expires": 1798472577.625048,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "csrfKey",
+      "value": "1c0128737e8b788707b5c379109eb6c2be277e8d",
+      "domain": ".dnspod.cn",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "loginFlag",
+      "value": "1",
+      "domain": ".dnspod.cn",
+      "path": "/",
+      "expires": 1798472577.625082,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "loginSync",
+      "value": "1",
+      "domain": ".dnspod.cn",
+      "path": "/",
+      "expires": 1798472577.625098,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "isSyncLogin",
+      "value": "1",
+      "domain": ".dnspod.cn",
+      "path": "/",
+      "expires": 1798472577.625113,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "EO-Bot-Js-Token",
+      "value": "local#C+mpzNMs9Go6RHwuIh0lcY9oVxhrSBb+Msh+/rDie6rdBESd0BLcy+p+x0oaESmePftVXmDczpcaXn+8BOMy+kifIE0LIZ27TD9B/CJCYB4KpK456BgHFyrIePw4gRqG0hyGF0ERwZ2Xeq8ECVe3P+qmqcw8zuBlUdZbNJ9OJq6N/2dkOLxpYydIY6anNTFSXvp3mEeCvn3yY/U64O/73SXHN6sIig0PUE4rjtruLO4Mmw7HrmZXcg==#WUY5v5XATJyJ61a9ZNGnjP72jowzbnTJLPNxmG1Zn9NUT3DE0DkJe9Jr8JFfuEkiLZzJYBkwP+a1H+6bKWILmWeMrAVoKQqTxUeMJE0yWXBk5jEK5Ksr4KJa0W28ZY2x4XyAhoFemJZ2dHs4f+tekVjj9PXsEyOmWPtCcx21YIxMNILe8O3n4a24zBtI/aTTX420vt95crmhhXAsUfVg9kxt/ihd9qHFKY5L9u99PVNh5BDrEGLrbYI9UBikDG/LWj+eelGplG7HvuqlLplsvwMmgzaNYXUcVKQlDsOy35Q8iWkBN4LxDSaaR5wNQH4Kg8+T3NyfCItj1/SUV4b+TEPzd/Dy+Pbn66VAeokArDHRYOPPGfaz2ogq+MgsqDjxXC2GZNOMJunpJn9uyWvsQ6bxyqyt3oHDfG9rN59fGfY=",
+      "domain": ".tencent.com",
+      "path": "/",
+      "expires": 1798350366.209559,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "id",
+      "value": "22e179b5b91801f4||t=1798299139|et=730|cs=002213fd48a15db16287e8a90f",
+      "domain": ".doubleclick.net",
+      "path": "/",
+      "expires": 1832906786.636341,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "login_intent_id",
+      "value": "1a2b5d20362_705886c38997",
+      "domain": ".cloud.tencent.com",
+      "path": "/",
+      "expires": 1798347374,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "uin",
+      "value": "o100017108638",
+      "domain": ".cloud.tencent.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "tinyid",
+      "value": "144115226344723652",
+      "domain": ".cloud.tencent.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "qcloud_outsite_refer",
+      "value": "https://open.weixin.qq.com",
+      "domain": ".cloud.tencent.com",
+      "path": "/",
+      "expires": 1798348580,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "intl",
+      "value": "1",
+      "domain": ".cloud.tencent.com",
+      "path": "/",
+      "expires": 1800938786.394133,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "skey",
+      "value": "4n7-xi5AHA5ePCIKygHkr4KYuuYQV1eQ*37oVDAJiqs_",
+      "domain": ".cloud.tencent.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "intl",
+      "value": "1",
+      "domain": ".qcloud.com",
+      "path": "/",
+      "expires": 1800938783.887881,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "skey",
+      "value": "4n7-xi5AHA5ePCIKygHkr4KYuuYQV1eQ*37oVDAJiqs_",
+      "domain": ".qcloud.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "intl",
+      "value": "1",
+      "domain": ".cloud.tencent.cn",
+      "path": "/",
+      "expires": 1800938784.14793,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "skey",
+      "value": "4n7-xi5AHA5ePCIKygHkr4KYuuYQV1eQ*37oVDAJiqs_",
+      "domain": ".cloud.tencent.cn",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "sensorsdata2015jssdkcross",
+      "value": "%7B%22distinct_id%22%3A%22100017108638%22%2C%22first_id%22%3A%221a2b2fb3ab0e62-08be78f10a5304-26071051-1152000-1a2b2fb3ab11a8a%22%2C%22props%22%3A%7B%22%24latest_traffic_source_type%22%3A%22%E7%9B%B4%E6%8E%A5%E6%B5%81%E9%87%8F%22%7D%2C%22identities%22%3A%22eyIkaWRlbnRpdHlfY29va2llX2lkIjoiMWEyYjJmYjNhYjBlNjItMDhiZTc4ZjEwYTUzMDQtMjYwNzEwNTEtMTE1MjAwMC0xYTJiMmZiM2FiMTFhOGEiLCIkaWRlbnRpdHlfbG9naW5faWQiOiIxMDAwMTcxMDg2MzgifQ%3D%3D%22%2C%22history_login_id%22%3A%7B%22name%22%3A%22%24identity_login_id%22%2C%22value%22%3A%22100017108638%22%7D%7D",
+      "domain": ".tencent.com",
+      "path": "/",
+      "expires": 1829450786,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "nick",
+      "value": "%E7%8E%8B%E6%B9%98%E5%8D%97QAQ",
+      "domain": ".cloud.tencent.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "qcact_fingerprint",
+      "value": "fp_client_3d924f59f0c6331f604f3faa43fef6bbde313d356fc2174dae71e6b3d16d709d",
+      "domain": "act-api.cloud.tencent.com",
+      "path": "/",
+      "expires": 1798433186.574848,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://cloud.tencent.com",
+      "localStorage": [
+        {
+          "name": "TDC_itoken",
+          "value": "664529424:1798299775"
+        },
+        {
+          "name": "AEGIS_ID",
+          "value": "10011010-1100-0011-0001-001000100010"
+        },
+        {
+          "name": "__BEACON_0WEB0792MW9KQHVP_last_report_time",
+          "value": "1798346787264"
+        },
+        {
+          "name": "__BEACON_0WEB0OEX9Y4SQ244_sending_event_ids",
+          "value": "[]"
+        },
+        {
+          "name": "__BEACON_0WEB0OEX9Y4SQ244_session_storage_key",
+          "value": "{\"sessionId\":\"0WEB0OEX9Y4SQ244_1798346766928\",\"sessionStart\":1798346766928}"
+        },
+        {
+          "name": "__DT_PERF_AGG_0WEB0792MW9KQHVP",
+          "value": "1798346785333-32"
+        },
+        {
+          "name": "__BEACON_0WEB0OEX9Y4SQ244_logid_start",
+          "value": "1798299138721"
+        },
+        {
+          "name": "dt_task_lock_queue_0WEB0792MW9KQHVP",
+          "value": "[]"
+        },
+        {
+          "name": "_gcl_ls",
+          "value": "{\"schema\":\"gcl\",\"version\":1,\"gcl_ctr\":{\"value\":{\"value\":0,\"timeouts\":0,\"errors\":0,\"eopCount\":0,\"creationTimeMs\":1798299139133},\"expires\":1806075139133},\"gsid_dc\":{\"value\":{\"joinId\":\"mEdWI2hFk_d7hlfy7ceR42Vrp2Uw0gxF-A\",\"lastJoinedTimeMs\":1798346767204},\"expires\":1798347067204},\"last_convs\":{\"value\":[],\"expires\":1806075752179}}"
+        },
+        {
+          "name": "__BEACON_0WEB0792MW9KQHVP_logid_start",
+          "value": "1798299139742"
+        },
+        {
+          "name": "__BEACON_0WEB0792MW9KQHVP_session_storage_key",
+          "value": "{\"sessionId\":\"0WEB0792MW9KQHVP_1798346770167\",\"sessionStart\":1798346770167}"
+        },
+        {
+          "name": "__BEACON_0WEB0792MW9KQHVP_4.7.16-web_normal_log_id",
+          "value": "1298"
+        },
+        {
+          "name": "__BEACON_0WEB0OEX9Y4SQ244_4.5.20-web_direct_log_id",
+          "value": "176"
+        },
+        {
+          "name": "__BEACON_0WEB0OEX9Y4SQ244_beacon_config_request_time",
+          "value": "1798346766928"
+        },
+        {
+          "name": "aegis_session_id",
+          "value": "{\"id\":\"SDK-bc886dd109e7655f0f8f\",\"sessionId\":\"b47fe3363fd7e0be85f6d40e7200ec41\"}"
+        },
+        {
+          "name": "__BEACON_0WEB0OEX9Y4SQ244_beacon_config",
+          "value": ""
+        },
+        {
+          "name": "__BEACON_deviceId",
+          "value": "ja79h0eB7BnE2jtyw44yAxFpmzR6B99H"
+        },
+        {
+          "name": "lastLoginMfa",
+          "value": "{\"100017108638_100017108638\":0}"
+        },
+        {
+          "name": "__BEACON_0WEB0792MW9KQHVP_is_new_user",
+          "value": "false"
+        },
+        {
+          "name": "__BEACON_0WEB0792MW9KQHVP_sending_event_ids",
+          "value": "[]"
+        },
+        {
+          "name": "__BEACON_0WEB0OEX9Y4SQ244_last_report_time",
+          "value": "1798346788423"
+        },
+        {
+          "name": "__DT_PERF_ALERT_0WEB0792MW9KQHVP",
+          "value": "1798346788416-4"
+        },
+        {
+          "name": "__BEACON_0WEB0792MW9KQHVP_4.7.16-web_direct_log_id",
+          "value": "62"
+        },
+        {
+          "name": "__BEACON_0WEB0OEX9Y4SQ244_is_new_user",
+          "value": "false"
+        },
+        {
+          "name": "opc-ads-storage",
+          "value": "{\"10014-FN5I0wt0GC8SNW0w\":{\"value\":\"1798346770837\",\"expireTime\":1798346830837}}"
+        },
+        {
+          "name": "sawebjssdkpageleave-992716266",
+          "value": "{\"identities\":{\"$identity_cookie_id\":\"1a2b2fb3ab0e62-08be78f10a5304-26071051-1152000-1a2b2fb3ab11a8a\",\"$identity_login_id\":\"100017108638\",\"$identity_anonymous_id\":\"1a2b2fb3ab0e62-08be78f10a5304-26071051-1152000-1a2b2fb3ab11a8a\"},\"distinct_id\":\"100017108638\",\"lib\":{\"$lib\":\"js\",\"$lib_method\":\"code\",\"$lib_version\":\"1.26.18\"},\"properties\":{\"$timezone_offset\":-480,\"$screen_height\":900,\"$screen_width\":1280,\"$viewport_height\":900,\"$viewport_width\":1280,\"$lib\":\"js\",\"$lib_version\":\"1.26.18\",\"$latest_traffic_source_type\":\"直接流量\",\"$title\":\"2026采购季 | AI焕新·智启新局\",\"$url\":\"https://cloud.tencent.com/act/pro/double11-202611\",\"$url_path\":\"/act/pro/double11-202611\",\"$referrer_host\":\"\",\"$referrer\":\"\",\"$viewport_position\":0,\"event_duration\":3.14,\"$is_first_day\":false},\"login_id\":\"100017108638\",\"anonymous_id\":\"1a2b2fb3ab0e62-08be78f10a5304-26071051-1152000-1a2b2fb3ab11a8a\",\"type\":\"track\",\"event\":\"$WebPageLeave\",\"time\":1798346786267,\"_track_id\":718936267,\"_flush_time\":1798346786267,\"heartbeat_interval_time\":5000}"
+        }
+      ]
+    }
+  ]
+}

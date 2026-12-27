@@ -1,0 +1,19 @@
+{
+  "activity_page": "https://cloud.tencent.com/act/pro/warmup-202606",
+  "activity_id": "166111704417621",
+  "activity_url": "https://cloud.tencent.com/act/pro/double11-202611?page=featured-202607&s_source=https%3A%2F%2Fcloud.tencent.com%2Fact%2Fpro%2Fwarmup-202606",
+  "goods_product": "lighthouse_v5",
+  "goods_keywords": [
+    "bundle_budget_mc_lg4_01",
+    "4核4G3M",
+    "4核4G"
+  ],
+  "regions": [
+    1
+  ],
+  "session_time": null,
+  "advance_ms": 1500,
+  "interval_ms": 100,
+  "max_fire_seconds": 180,
+  "cookie": ""
+}

@@ -1,0 +1,11 @@
+2026/12/27-12:46:09.183 a5bc Recovering log #52
+2026/12/27-12:46:09.183 a5bc Level-0 table #54: started
+2026/12/27-12:46:09.183 a5bc Level-0 table #54: 0 bytes OK
+2026/12/27-12:46:09.187 a5bc Delete type=0 #52
+2026/12/27-12:46:09.187 a5bc Delete type=3 #50
+2026/12/27-12:46:10.176 9520 Compacting 1@0 + 1@1 files
+2026/12/27-12:46:10.178 9520 Generated table #56@0: 2182 keys, 38018 bytes
+2026/12/27-12:46:10.178 9520 Compacted 1@0 + 1@1 files => 38018 bytes
+2026/12/27-12:46:10.179 9520 compacted to: files[ 0 1 0 0 0 0 0 ]
+2026/12/27-12:46:10.179 9520 Delete type=2 #49
+2026/12/27-12:46:10.179 9520 Delete type=2 #51
